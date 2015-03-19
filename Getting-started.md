@@ -25,4 +25,4 @@ Start server via "node server.js"
 Open browser on http://127.0.0.1:59278
 
 **Step 5: Check Wifi**
-Check if the machine which is running the Eye-Fi Server is connected to the Eye-Fi Mobi SD Card hotspot via WLAN.
+Check if the machine which is running the Eye-Fi Server is connected to the Eye-Fi Mobi SD Card hotspot via WLAN. The wifi key for your Eye-Fi SD is the ten-digit Code on the enclosed orange card with the activation instructions.
