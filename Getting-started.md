@@ -19,9 +19,11 @@ b) Install every module via "npm install modulename --save". The following modul
 - socket.io
 
 **Step 3: Start Server**
+
 Start server via "node server.js"
 
 **Step 4: Start Client**
+
 Open browser on http://127.0.0.1:59278
 
 **Step 5: Check Wifi**
