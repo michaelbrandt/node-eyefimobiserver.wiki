@@ -14,9 +14,11 @@ b) Install every module via "npm install modulename --save". The following modul
 - xml2js
 - body-parser
 - multer
-- python-shell
 - serve-static
 - socket.io
+- iconv-lite
+- MD5
+- buffer
 
 **Step 3: Start Server**
 
