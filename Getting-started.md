@@ -19,6 +19,7 @@ b) Install every module via "npm install modulename --save". The following modul
 - iconv-lite
 - MD5
 - buffer
+- randomstring
 
 **Step 3: Start Server**
 
